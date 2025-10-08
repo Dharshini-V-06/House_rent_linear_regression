@@ -1,0 +1,13 @@
+prefix=D:/Linear_regression/linear_regression/Library
+exec_prefix=D:/Linear_regression/linear_regression/Library
+libdir=D:/Linear_regression/linear_regression/Library/lib
+sharedlibdir=D:/Linear_regression/linear_regression/Library/lib
+includedir=D:/Linear_regression/linear_regression/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
