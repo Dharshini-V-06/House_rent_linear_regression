@@ -13,6 +13,7 @@ The notebook walks through data preprocessing, exploratory data analysis (EDA), 
 * Evaluate the model’s accuracy using performance metrics
 
 Dataset link: [House rent](https://www.kaggle.com/datasets/iamsouravbanerjee/house-rent-prediction-dataset?select=House_Rent_Dataset.csv) 
+
 App link: [House rent prediction app](https://houserentlinearregression-s79gqnkxsghptwexfpoad3.streamlit.app/)
 ### Tech Stack
 
